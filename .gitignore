@@ -1,0 +1,52 @@
+# Virtual environments
+venv/
+.env/
+.env.local/
+.env.*
+.venv/
+venv.bak/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Flask instance folder
+instance/
+
+# SQLite database files
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Byte-compiled / packaged files
+build/
+dist/
+*.egg-info/
+
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# Docker / compose
+*.pid
+*.tar
+docker-compose.override.yml
+
+# Local environment configuration
+.envrc
